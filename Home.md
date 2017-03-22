@@ -1,1 +1,9 @@
-Welcome to the zebulun78.github.io wiki!
+# Custom code howto
+next line 
+
+`<?php echo 'hello';`
+
+***
+
+
+***
